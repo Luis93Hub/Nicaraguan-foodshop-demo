@@ -140,10 +140,12 @@ nav {
   z-index: 2;
 }
 nav strong {
-  font-size: 23px;
-  letter-spacing: -1px;
+  font-size: 13px;
+  letter-spacing: -0.25px;
   color: var(--ink);
-  padding: 19px 9px 26px;
+  padding: 19px 4px 26px;
+  gap: 6px;
+  white-space: nowrap;
 }
 nav strong svg {
   color: var(--accent);

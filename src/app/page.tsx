@@ -58,7 +58,7 @@ const icons = [
   Wallet,
   Settings,
 ];
-const key = "nicapos-demo-v1";
+const key = "drunic-cloud-pos-demo-v1";
 function Photo({ id }: { id: number }) {
   return id > 12 ? (
     <Package />
@@ -132,7 +132,7 @@ export default function App() {
       warning={warning}
     />
   ) : (
-    <h1>Abriendo NicaPOS…</h1>
+    <h1>Abriendo DRUNIC CLOUD POS…</h1>
   );
 }
 function Desk({
@@ -290,8 +290,8 @@ function Desk({
   return (
     <div className={"app" + (dark ? " dark" : "")}>
       <nav className={menu ? "expanded" : ""}>
-        <strong>
-          <Store /> NicaPOS
+        <strong title="DRUNIC CLOUD POS">
+          <Store /> <span>DRUNIC CLOUD POS</span>
         </strong>
         {pages.map((name, i) => {
           const Icon = icons[i];
